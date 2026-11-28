@@ -10,6 +10,7 @@
 ---
 ## Token Rug Checking
 ### 1. Multi-threat
+-[AIDYOR](https://aidyor.app/)
 - [TokenSniffer](https://tokensniffer.com/)
 - [StaySAFU](https://app.staysafu.org/scanner)
 - [GoPlusLabs](https://gopluslabs.io/token-security/)
@@ -31,6 +32,7 @@ Usual threats include honeypot (unsellable), high taxes, liquidity concentration
 
 ### 2. Single-threat
 #### 2.1. Honeypot
+-[AIDYOR](https://aidyor.app/)
 - [HONEYPOT.is](https://honeypot.is/)
 - [TheRugCheck](https://therugcheck.com/bsc/)
 - [RugDoc](https://rugdoc.io/honeypot/)
